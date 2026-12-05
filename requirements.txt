@@ -1,0 +1,5 @@
+numpy
+qiskit
+cirq-core
+# optional, only for pcap_stats.py / tls_handshake_parser.py:
+dpkt
